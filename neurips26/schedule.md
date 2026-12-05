@@ -15,7 +15,7 @@ permalink: /neurips26/schedule
 | 8:30 am – 8:35 am | Opening Remarks | Organizing Team |
 | 8:35 am – 9:10 am | Invited Talk 1 | Charlotte Deane |
 | 9:10 am – 9:45 am | Invited Talk 2 | Adam Zsolt Wagner |
-| 9:45 am – 10:00 am | Coffee Break | |
+| 9:45 am – 10:00 am | AbbVie AI Partnerships | Sunny Kang |
 | 10:00 am – 10:35 am | Invited Talk 3 | Anna Scaglione |
 | 10:35 am – 11:15 am | Contributed Talks Block 1 (3 × 10 min) | |
 | 11:15 am – 12:30 pm | Poster Session 1 | |
