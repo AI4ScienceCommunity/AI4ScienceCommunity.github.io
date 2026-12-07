@@ -53,11 +53,11 @@ Panelist:
   #   interest: 
   #   image: assets/images/max.png 
 
-  - name: Marinka Zitnik (Moderator)
-    url: https://zitniklab.hms.harvard.edu
-    aff: Harvard
+  - name: Priya Donti (Moderator)
+    url: https://priyadonti.com/
+    aff: MIT
     interest: 
-    image: assets/images/marinka.png  
+    image: assets/images/priya.jpg
 
   - name: David Rolnick
     url: https://davidrolnick.com/
